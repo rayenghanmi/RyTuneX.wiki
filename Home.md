@@ -12,8 +12,8 @@ RyTuneX is a comprehensive system optimization tool designed to enhance the perf
 
 ## Documentation
 
-- [Features](Features.md)
-- [Installation](Installation.md)
-- [Usage](Usage.md)
-- [Contributing](Contributing.md)
-- [Support](Support.md)
+- [Features](https://github.com/rayenghanmi/RyTuneX/wiki/Features)
+- [Installation](https://github.com/rayenghanmi/RyTuneX/wiki/Installation)
+- [Usage](https://github.com/rayenghanmi/RyTuneX/wiki/Usage)
+- [Contributing](https://github.com/rayenghanmi/RyTuneX/wiki/Contributing)
+- [Support](https://github.com/rayenghanmi/RyTuneX/wiki/Support)
