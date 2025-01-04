@@ -159,4 +159,4 @@
 - **GPU Information**: Display detailed information about the GPU.
 - **RAM Information**: Display detailed information about the RAM.
 - **Disk Information**: Display detailed information about the disk drives.
-- **Extract and Import Drivers**: Extract and import drivers for backup and restoration.
+- **Extract Drivers**: Extract drivers for easier backup.
