@@ -3,7 +3,6 @@
 ## Prerequisites
 
 - Windows 10 version 19041.0 (May 2020 Update) or later.
-- .NET 8 runtime.
 
 ## Steps
 
