@@ -4,22 +4,38 @@
 
 - Windows 10 version 19041.0 (May 2020 Update) or later.
 
-## Option 1: Automatic Installation (Recommended)
+## Option 1: Microsoft Store (Recommended)
 
-1. Open a terminal (cmd, PowerShell, or Windows Terminal).
+Install RyTuneX directly from the Microsoft Store:  
 
-2. Run the following command:
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Install-blue?logo=microsoft&style=for-the-badge)](https://apps.microsoft.com/detail/9PDH8M7HF2SQ)
 
+**Benefits**
+- Automatic updates  
+- Verified and secure installation  
+- No manual steps  
+
+## Option 2: GitHub Releases (MSIX)
+
+1. **Download**  
+   - Get the latest `.msixbundle` from GitHub Releases:  
+
+[![GitHub Releases](https://img.shields.io/badge/GitHub-Releases-black?logo=github&style=for-the-badge)](https://github.com/rayenghanmi/RyTuneX/releases/latest)
+
+2. **Install**  
+   - Double-click the downloaded `.msixbundle` file.  
+   - Windows App Installer will open automatically.
+
+3. **Confirm**  
+   - Click **Install** and wait for completion.
+
+## Option 3: Automatic Installation (PowerShell)
+
+Install directly via PowerShell (downloads and installs the MSIX bundle automatically):
+
+```shell
+irm "https://raw.githubusercontent.com/rayenghanmi/rytunex/main/install.ps1" | iex
 ```
-winget install rytunex
-```
 
-## Option 2: Manual Installation
-
-1. Download the latest release of RyTuneX from the [GitHub Releases](https://github.com/rayenghanmi/rytunex/releases) page.
-2. Extract the downloaded ZIP file to a desired location.
-3. Run the `RyTuneXSetup.exe` file to install the application.
-4. Follow the on-screen instructions to complete the installation.
-
-![Installation Step 1](https://github.com/user-attachments/assets/44b673e1-2e20-4692-a362-23d43f0a0b6b)
-![Installation Step 2](https://github.com/user-attachments/assets/06318ec2-aaf6-4ab9-8394-84a3a6312b19)
+> [!IMPORTANT]  
+> Always install RyTuneX from official sources: the **Microsoft Store**, the **GitHub releases page**, or via the **official PowerShell installer** to ensure authenticity and security.
